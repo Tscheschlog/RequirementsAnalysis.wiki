@@ -1,4 +1,4 @@
-# 1. Introduction
+# Introduction
 ## Business purpose
 ## Business scope
 ## Overview
