@@ -842,13 +842,13 @@ Excluding non-materiel solutions
 * Anatomy of a great BRD
   * Include the following components
     * Project Overview
-* Success factors
-* Project Scope
-* Stakeholder information
-* Business Requirements
-* Scope of the Solution
-* Project Constraints
-* Quality Control Measures
+    * Success factors
+    * Project Scope
+* * * Stakeholder information
+* * * Business Requirements
+* * * Scope of the Solution
+* * * Project Constraints
+* * * Quality Control Measures
 Top 5 tips for writing the perfect BRD
 Practice effective requirements elicitation
 Nine primary elicitation methods
