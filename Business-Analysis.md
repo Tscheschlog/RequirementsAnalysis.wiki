@@ -142,7 +142,7 @@ Operational modes or scenarios missing
 Proven Practices
 Models of operational scenarios
 Models of the context
-(6.2)  Business or Mission Analysis Process
+# (6.2)  Business or Mission Analysis Process
 Purpose
 Define business / mission -> problem / opportunity
 Some combination of the aforementioned
@@ -165,9 +165,9 @@ Define the problem or opportunity space
 Characterize the solution space
 Evaluate alternative solution classes
 Manage the Business or Mission Analysis
-(8.2.2) Business Requirement Specifacation (BRS) example Outline
+# (8.2.2) Business Requirement Specifacation (BRS) example Outline
 Proper Organization 
-Introduction
+Introduction# 
 Business Purpose
 Business Scope
 Business Overview
@@ -201,7 +201,7 @@ Retirement concept
 Project Constraints
 Appendix
 Acronyms and abbreviations
-(9.3) Business Requirements Specifacation (BRS) content
+# (9.3) Business Requirements Specifacation (BRS) content
 BRS overview
 “The project shall produce the following information item content in accordance with the project’s policies with respect to the business requirements specification. Organization of the content such as the order and section structure may be selected in accordance with the project’s information management policies.”
 Business Purpose
@@ -290,7 +290,7 @@ Other High-Level life-cycle concepts
 “Describe how the system of interest is to be acquired, deployed, supported and retired.”
 Project Constraints
 “Describe constraints to performing the project within cost and schedule”.
-The Business Analysis Process: 8 Steps to Being and Effective Business Analyst
+# The Business Analysis Process: 8 Steps to Being and Effective Business Analyst
 Step 1: Get Oriented
 Important Note …
 “ensure you are not only moving quickly but also able to be an effective and confident contributor on the project.”
@@ -355,7 +355,7 @@ Key responsibilities …
 “Evaluating the actual progress made against the business objectives for the project to show the extent to which the original objectives have been fulfilled.”
 “Communicating the results to the project sponsor, and if appropriate, to the project team and all members of the organization.”
 “Suggesting follow-up projects and initiatives to fully realize the intended business objectives of the project or to solve new problems that are discovered while evaluating the impact of this project.”
-Research / Information Literacy
+# Research / Information Literacy
 Research
 “Identifying and collecting credible, reliable information from many sources.”
 Aspects
@@ -385,7 +385,7 @@ Finding information
 Collecting information
 ALWAYS get information from more than one source
 At least for the sake of verifying any findings
-“Software Requirements” Weigers book Ch. 4 The business analyst
+# “Software Requirements” Weiger's book Ch. 4 The business analyst
 The Business Analyst’s Role
 Primary Resposibility
 “primary responsibility to elicit, analyze, document, and validate the needs of the project stakeholders.”
@@ -527,7 +527,7 @@ Take a class
 Improvise
 Adapt 
 Overcome …
-“Software Requirements” Weigers book Ch. 5 Establishing the business requirements
+# “Software Requirements” Weigers book Ch. 5 Establishing the business requirements
 Defining Business Requirements
 (Because we definitely haven’t beaten this horse to death yet)
 Identifying desired business benefits
@@ -667,11 +667,7 @@ Do we have the same understanding of the projects objectives/scope?
 FIX IT IF WE DO
 Write down all measurable business objectives in a format that can be shared easily
 Bring to the next meet and see what happens …
-
-
-
-
-Characterize the solution space
+# Characterize the solution space
 Tasks:
 Define preliminary operational concepts and other concepts in life cycle stages. 
 Identify candidate alternative solution classes that span the potential solution space. 
@@ -688,7 +684,7 @@ The Retirement Concept
 the way the system will be removed from operation and retired, including the disposal of any hazardous materials used in or resulting from the process.
 Importance
 Establishing the correct requirements to address to problem or tackle an opportunity
-Evaluate alternative solution classes
+# Evaluate alternative solution classes
 Tasks:
 Assess each alternative solution class. 
 Alternatives are considered based on available resources
@@ -712,29 +708,29 @@ Provide key [artifacts and] information items that have been selected for baseli
 Key information and artifacts include
 Preliminary life-cycle concepts:
 OpsCon
-Aquisition concept
+Acquisition concept
 Deployment concept
 Support concept
 Retirement concept
 Trade study reports and supporting analysis
-High-level operational concept
-Describe the proposed system in a high-level manner, include the following
+# High-level operational concept
+Describe the proposed system in a high-level manner, including the following
 Operational policies and constraints
 Description of the proposed system
 Modes of system operation
 User classes and other involved personnel
 Support environment
-High-level operational scenarios
+# High-level operational scenarios
 Give examples of …
 Who is using the system?
 users/operators/maintainers
 How do they interact with the system?
 Scenarios should be uniquely named and numbered
-Other high-level life-cycle concepts
-Descibe how the system of interest is to be acquired, deployed, supported, and retired
+# Other high-level life-cycle concepts
+Describe how the system of interest is to be acquired, deployed, supported, and retired
 Project constraints
 Describe constraints to performing the project within cost and schedule
-MITRE Systems Engineering Guide - Concept Development
+# MITRE Systems Engineering Guide - Concept Development
 Definition
 Concept development is a set of activities that are carried out early in the systems engineering life cycle to collect and prioritize operational needs and challenges, develop alternative concepts to meet the needs, and select a preferred one as the basis for subsequent system or capability development and implementation. 
 Keywords
@@ -840,18 +836,18 @@ Narrowing the solution space too quickly
 Narrowing the solution space too slowly
 Insufficient stakeholder engagement
 Excluding non-materiel solutions
-Top tips for writing the perfect business requirements document
-What is a business requirements document?
-Business requirements vs. functional requirements
-Anatomy of a great BRD
-Include the following components
+# Top tips for writing the perfect business requirements document
+## What is a business requirements document?
+* Business requirements vs. functional requirements
+* Anatomy of a great BRD
+ * Include the following components
 Project Overview
 Success factors
 Project Scope
 Stakeholder information
 Business Requirements
 Scope of the Solution
-Project Constraints
+# Project Constraints
 Quality Control Measures
 Top 5 tips for writing the perfect BRD
 Practice effective requirements elicitation
