@@ -840,7 +840,7 @@ Excluding non-materiel solutions
 ## What is a business requirements document?
 * Business requirements vs. functional requirements
 * Anatomy of a great BRD
- * Include the following components
+  * Include the following components
 Project Overview
 Success factors
 Project Scope
