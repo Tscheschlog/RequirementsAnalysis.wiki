@@ -1,5 +1,4 @@
-# Wireframe Fidelity
-
-
-
-# Process of Creation
+# Overview of Wireframe Fidelity and its Benefits
+Sketch, low-fidelity, and medium/high-fidelity wireframes are all used to represent the design of a Google Dialogflow ES conversation bot. Sketches are quick, rough drawings used to brainstorm ideas and map out the general flow of the conversation. Low-fidelity wireframes are more detailed and serve as a rough draft of the bot's design, while medium/high-fidelity wireframes are more refined and polished, often including more specific design elements and interactions. Using different fidelity wireframes helps with planning by allowing designers to iterate quickly and efficiently, ensuring that the final product meets the needs of the user and accomplishes the intended goals.
+# Process for Creating a Wireframe
+The process of creating a wireframe for a Google Dialogflow ES conversation bot involves several steps. First, the designer must identify the user intents that the bot will handle, such as Next Step, Select Step, Welcome, and Go Back. Next, they must create a flowchart to map out the conversation flow, including all possible user responses and the bot's corresponding actions. Once the flowchart is complete, the designer can move on to creating wireframes, starting with sketches and progressing to more detailed low-fidelity and medium/high-fidelity designs. Throughout the process, the designer should work closely with the team responsible for formatting the bot's responses and integrating with external servers such as Cloudinary to ensure a seamless user experience.
