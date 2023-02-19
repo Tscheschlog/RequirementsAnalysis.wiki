@@ -114,7 +114,7 @@ transformed.
 * General
   * Include descriptive attributes designed to assist in identifying relevant requirements and to help in understanding and managing the requirements. The attribute information should be associated with the requirements in the selected requirements repository
 * Important Examples of requirements attributes include ...
-  * Identification. Each requirement should be uniquely identified (i.e., number, name tag, mnemonic).
+  * **Identification**. Each requirement should be uniquely identified (i.e., number, name tag, mnemonic).
 Identification can reflect linkages and relationships if needed, or they can be separate from
 identification. Unique identifiers aid in requirements tracing. Once assigned, the identification is
 unique - it is never changed (even if the identified requirement changes) nor is it reused (even if the
@@ -123,44 +123,73 @@ Version Number (an indication of the version of the requirement). This is to mak
 correct version of the requirement is being implemented as well as to provide an indication of the
 volatility of the requirement. A requirement that has a lot of change could indicate a problem or risk
 to the project.
-  * Owner. The person or element of the organization that maintains the requirement, who has the
-right to say something about this requirement, approves changes to the requirement, and reports
+  * **Owner**. The person or element of the organization that maintains the requirement, who has the
+right to say something about this requirement approves changes to the requirement, and reports
 the status of the requirement.
-  * Stakeholder Priority. The priority of each requirement should be identified. This may be established
+  * **Stakeholder Priority**. The priority of each requirement should be identified. This may be established
 through a consensus process among potential stakeholders. As appropriate, a scale such as 1-5 or
-a simple scheme such as High, Medium or Low, could be used for identifying the priority of each
+a simple scheme such as High, Medium, or Low, could be used to identify the priority of each
 requirement. The priority is not intended to imply that some requirements are not necessary, but
 it may indicate what requirements are candidates for the trade space when decisions regarding
 alternatives are necessary. Prioritization needs to consider the stakeholders who need the
 requirements. This facilitates trading off requirements and balancing the impact of changes among
 stakeholders.
-  * Risk. A risk value is assigned to each requirement based on risk factors. Requirements that are at risk
+  * **Risk**. A risk value is assigned to each requirement based on risk factors. Requirements that are at risk
 include requirements that fail to have the set of characteristics that well-formed requirements should
 have. Failing to have these characteristics can result in the requirement not being implemented
 (fails system verification) and entity needs not being realized (fails system validation). Risk can also
 address feasibility/attainability in terms of technology, schedule, cost, politics, etc. If the technology
 needed to meet the requirement is new with a low maturity the risk is higher than if using a mature
-technology used in other similar projects. The risk may also be inherited from a parent requirement.
-  * Rationale. The rationale for establishing each requirement should be captured. The rationale
+technology used in other similar projects. The risk may also be inherited from a parent's requirement.
+  * **Rationale**. The rationale for establishing each requirement should be captured. The rationale
 provides the reason that the requirement is needed and points to any supporting analysis, trade
-the study, modeling, simulation or other substantive objective evidence.
-  * Difficulty. The assumed difficulty for each requirement should be noted (e.g., Easy/Nominal/
+the study, modeling, simulation, or other substantive objective evidence.
+  * **Difficulty**. The assumed difficulty for each requirement should be noted (e.g., Easy/Nominal/
 Difficult). This provides additional context in terms of requirements breadth and affordability. It
 also helps with cost modeling.
-  * Type. Requirements vary in intent and in the kinds of properties they represent. Use of a type
+  * **Type**. Requirements vary in intent and in the kinds of properties they represent. Use of a type
 attribute aids in identifying relevant requirements and categorizing requirements into groups for
 analysis and allocation.
-
-
-
-
-
-
-
-
-
-
+* Important Examples of requirements type attributes include ...
+  * **Functional/Performance**. Functional requirements describe the system or system element functions
+or tasks to be performed by the system. Performance is an attribute of the function. A performance
+requirement alone is an incomplete requirement. Performance is normally expressed quantitatively.
+  * **Interface**. Interface requirements are the definition of how the system is required to interact
+with external systems (external interface), or how system elements within the system, including
+human elements, interact with each other (internal interface). External interface requirements
+state characteristics required of the system, software, or service at a point or region of connection
+of the system, software, or service to the world outside of the item. They include, as applicable,
+characteristics such as location, geometry, and what the interface is to be able to pass in each
+direction.
+  * **Process Requirements**. These are stakeholder, usually acquirer or user, requirements imposed
+through the contract or statement of work. Process requirements include compliance with national, state, or local laws, including environmental laws, administrative requirements, acquirer/supplier
+relationship requirements, and specific work directives. Process requirements may also be imposed
+on a program by corporate policy or practice. System or system element implementation process
+requirements, such as mandating a particular design method, are usually captured in project
+agreement documentation such as contracts, statements of work, and quality plans.
+  * **Quality (Non-Functional) Requirements**. Include a number of the 'ilities' in requirements to
+include, for example, transportability, survivability, flexibility, portability, reusability, reliability,
+maintainability, and security. The kinds of quality requirements (e.g., "ilities") should be identified
+prior to initiating the requirements activities. This should be tailored to the system(s) being
+developed. As appropriate, measures for the quality requirements should be included as well.
+  * **Usability/Quality-in-Use Requirements** (for user performance and satisfaction). Provide the basis for
+the design and evaluation of systems to meet user needs. Usability/Quality-in-Use requirements
+are developed in conjunction with and form part of, the overall requirements specification of a system.
+  * **Human Factors Requirements**. State-required characteristics for the outcomes of interaction
+with human users (and other stakeholders affected by use) in terms of safety, performance,
+effectiveness, efficiency, reliability, maintainability, health, well-being, and satisfaction. These
+include characteristics such as measures of usability, including effectiveness, efficiency, and
+satisfaction; human reliability; freedom from adverse health effects.
 # Sample Requirement Statement
+
+
+
+
+
+
+
+
+
 
 ## Characteristics of this individual requirement
 
