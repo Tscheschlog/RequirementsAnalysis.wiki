@@ -1,5 +1,6 @@
 # General Requirement Statement Notes
-
+* What is a Requirement?
+  * This
 ## Product and Process Requirements
 
 ## Functional and Nonfunctional Requirements
