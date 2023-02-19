@@ -1,1 +1,1 @@
-Link: https://github.com/Tscheschlog/RequirementsAnalysis/wiki/Business-Analysis-Notes
+Link: https://github.com/Tscheschlog/RequirementsAnalysis/wiki/Business-Analysis
