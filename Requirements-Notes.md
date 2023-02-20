@@ -181,17 +181,15 @@ effectiveness, efficiency, reliability, maintainability, health, well-being, and
 include characteristics such as measures of usability, including effectiveness, efficiency, and
 satisfaction; human reliability; freedom from adverse health effects.
 # Sample Requirement Statement
-
-
-
-
-
-
-
-
-
-
+* Requirement - [Condition][Subject][Action][Object][Constraint of Action]
+  * When speech that triggers the "Select Step" intent is received, the system shall respond to the user with the appropriate information within 1 second.
 ## Characteristics of this individual requirement
+
+
+
+
+
+
 
 ## Requirements language criteria
 
