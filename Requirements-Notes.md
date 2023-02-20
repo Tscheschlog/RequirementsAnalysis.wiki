@@ -182,7 +182,7 @@ include characteristics such as measures of usability, including effectiveness, 
 satisfaction; human reliability; freedom from adverse health effects.
 # Sample Requirement Statement
 * Requirement - [Condition][Subject][Action][Object][Constraint of Action]
-  * Intent.selectStep.1 [Priority: High] When speech that triggers the "Select Step" intent is received, the system shall respond to the user with the requested step text and image within 3 seconds.
+  * Intent.selectStep.1.V01 [Priority: High] When speech that triggers the "Select Step" intent is received, the system shall respond to the user with the requested step text and image within 3 seconds.
 ## Characteristics of this individual requirement
 * Necessary
   * This requirement states the capability of the system by stating it must respond within 3 seconds.
@@ -209,38 +209,12 @@ satisfaction; human reliability; freedom from adverse health effects.
   * The aforementioned vague and general terms are avoided in the requirement.
 ## Requirements attributes
 * Identification
-  * The requirement was given the identification of Intent.selectStep.1. This states that it is a requirement about the intents of the system, select step, and it is the first one, 1.
+  * The requirement was given the identification of Intent.selectStep.1.V01. This states that it is a requirement about the intents of the system, select step, it is the first one, 1, and it is version one, V01.
 * Stakeholder Priority
   * The requirement has a priority of high due to it being determined that if it takes longer than three seconds it would become a large confounding variable in the research.
 * Type
-  * The requirement is a product requirement
+  * The requirement is a product requirement since it is showing 'what the system does', not 'how the system does' an action. This requirement would be nonfunctional since we are describing how well the system should perform a non-specific action.
 * Version Number
-  *
+  * This requirement has the version denoted on the end, V01. This indicates the version is 1.
 * Owner
-  *
-* Risk
-  *
-* Rationale
-  *
-* Difficulty
-  *
-* Functional/Performance
-  *
-* Interface
-  *
-* Process Requirements
-  *
-* Quality
-  *
-* Usability/Quality-in-Use Requirements
-  *
-* Human Factors Requirements
-  *
-
-
-
-
-
-
-
-
+  * This requirement has a single stakeholder who has a final say in what is a requirement of the system, however, changes and revisions can be made at the discretion of the engineer.
