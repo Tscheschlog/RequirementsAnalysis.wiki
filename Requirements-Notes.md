@@ -182,19 +182,34 @@ include characteristics such as measures of usability, including effectiveness, 
 satisfaction; human reliability; freedom from adverse health effects.
 # Sample Requirement Statement
 * Requirement - [Condition][Subject][Action][Object][Constraint of Action]
-  * When speech that triggers the "Select Step" intent is received, the system shall respond to the user with the appropriate information within 1 second.
+  * When speech that triggers the "Select Step" intent is received, the system shall respond to the user with the requested step text and image within 3 seconds.
 ## Characteristics of this individual requirement
-
-
-
-
-
-
-
+* Necessary
+  * This requirement states the capability of the system by stating it must respond within 3 seconds.
+* Appropriate
+  * This requirement allows much flexibility in design so long as the performance and accuracy of responses are not hindered. 
+* Unambiguous
+  * This requirement does not use language that can be interpreted in more than one way. 
+* Complete
+  * This requirement states the need, what is expected, and how it should be performed.
+* Singular
+  * This requirement has a single goal that the system needs to accomplish.
+* Feasible
+  * This requirement is possible to attain with the current system constraints.
+* Verifiable
+  * This requirement is testable to verify that it passes the stated requirement.
+* Correct
+  * This requirement is accurate in what is needed to be presented by the system.
+* Conforming
+  * This requirement follows the standard for writing requirements for agile methodologies.
 ## Requirements language criteria
-
+* Requirements should state 'what' is needed, not 'how'
+  * The requirement states what the system will do when the "Select Step" intent is received. Not how the system determines the step, intent, or how the response is generated.
+* Vague and general terms shall be avoided
+  * The aforementioned vague and general terms are avoided in the requirement.
 ## Requirements attributes
 * Identification
+
 * Stakeholder Priority
 * Type
 
