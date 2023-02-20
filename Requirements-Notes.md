@@ -182,7 +182,7 @@ include characteristics such as measures of usability, including effectiveness, 
 satisfaction; human reliability; freedom from adverse health effects.
 # Sample Requirement Statement
 * Requirement - [Condition][Subject][Action][Object][Constraint of Action]
-  * When speech that triggers the "Select Step" intent is received, the system shall respond to the user with the requested step text and image within 3 seconds.
+  * Intent.selectStep.1 [Priority: High] When speech that triggers the "Select Step" intent is received, the system shall respond to the user with the requested step text and image within 3 seconds.
 ## Characteristics of this individual requirement
 * Necessary
   * This requirement states the capability of the system by stating it must respond within 3 seconds.
@@ -209,7 +209,38 @@ satisfaction; human reliability; freedom from adverse health effects.
   * The aforementioned vague and general terms are avoided in the requirement.
 ## Requirements attributes
 * Identification
-
+  * The requirement was given the identification of Intent.selectStep.1. This states that it is a requirement about the intents of the system, select step, and it is the first one, 1.
 * Stakeholder Priority
+  * The requirement has a priority of high due to it being determined that if it takes longer than three seconds it would become a large confounding variable in the research.
 * Type
+  * The requirement is a product requirement
+* Version Number
+  *
+* Owner
+  *
+* Risk
+  *
+* Rationale
+  *
+* Difficulty
+  *
+* Functional/Performance
+  *
+* Interface
+  *
+* Process Requirements
+  *
+* Quality
+  *
+* Usability/Quality-in-Use Requirements
+  *
+* Human Factors Requirements
+  *
+
+
+
+
+
+
+
 
