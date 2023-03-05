@@ -1,5 +1,7 @@
 # 1. Introduction
 ## 1.1 Business purpose
+* Purpose
+  * To create a custom conversation that users can have to receive in-depth instruction on the assembly objects.
 ## 1.2 Business scope
 ## 1.3 Business overview
 ## 1.4 Definitions
