@@ -12,7 +12,7 @@ The business will utilize the power of conversational AI to provide a more inter
 * Cloudinary: A cloud-based image and video management solution.
 * Assembly: A process of putting together various parts to create a finished product.
 ## 1.5 Major stakeholders
-The major stakeholders in this business are the users who need to assemble the product, the developers who will build the conversational AI platform, and the cloud hosting providers who will store the images and data.
+The major stakeholders in this business are the users who need to assemble the product, the developers who built the conversational AI platform, and the cloud hosting providers who will store the images and data.
 # 2. References
 # 3. Business management requirements
 ## 3.1 Business environment
@@ -112,7 +112,10 @@ Date: March 4, 2023
       * 9.2.4 References
       * 9.2.5 Acronyms and Abbreviations
 * List of Figures
-  * N/A
+![1](https://user-images.githubusercontent.com/72578289/222938081-9a322639-77df-47a7-9dfb-4e585f6432ed.PNG)
+![2](https://user-images.githubusercontent.com/72578289/222938082-567d2a07-ccdf-4274-af03-b7358ad3e506.PNG)
+![3](https://user-images.githubusercontent.com/72578289/222938083-459a2cdb-fe7c-4f64-83c4-fb8192aa9122.PNG)
+![4](https://user-images.githubusercontent.com/72578289/222938084-881e68d5-8a17-41c2-8bff-e56666e1fc05.PNG)
 * List of Tables
   * N/A
 ### 9.2.3 Definitions
