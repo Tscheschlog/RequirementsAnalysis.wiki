@@ -107,10 +107,10 @@ Date: March 4, 2023
     * 8.1 Acronyms and abbreviations
   * Information item Content
     * 9.2 General Content
-    * 9.2.1 Identification
-    * 9.2.3 Definitions
-    * 9.2.4 References
-    * 9.2.5 Acronyms and Abbreviations
+      * 9.2.1 Identification
+      * 9.2.3 Definitions
+      * 9.2.4 References
+      * 9.2.5 Acronyms and Abbreviations
 * List of Figures
   * N/A
 * List of Tables
