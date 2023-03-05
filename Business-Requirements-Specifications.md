@@ -38,7 +38,8 @@ The business will need to ensure that the conversational AI platform provides ac
 The business will require a team of developers to build and maintain the conversational AI platform, as well as a cloud hosting provider to store the images and data.
 # 5. Preliminary operational concept of the proposed system
 ## 5.1 Preliminary operational concept 
-The proposed system will utilize Dialogflow ES and Google Nest Hub to provide users with interactive assembly instructions. The express server will handle user requests and store data
+* The proposed system will utilize Dialogflow ES and Google Nest Hub to provide users with interactive assembly instructions. 
+* The express server will handle user requests and store data.
 ## 5.2 Preliminary operational scenarios
 * The user initiates the conversation by saying "Hey Google, start assembly instructions".
 * The system greets the user and asks which assembly process they want to perform.
@@ -72,13 +73,20 @@ The system will be retired when it is no longer needed or when newer technology 
 * revision notice
 ### 9.2.2 Front Matter
 * table of contents
-* List of figures
-* List of tables
+* List of Figures
+* List of Tables
 ### 9.2.3 Definitions
-* Any definitions
+* Cloudinary - A cloud-based media management platform that allows businesses to store, manage, and manipulate images and videos in the cloud.
+* Dialogflow ES - A natural language understanding platform that allows developers to create conversational interfaces for various platforms and devices.
+* Express Server - A fast, unopinionated, minimalist web framework for Node.js that allows developers to create web applications and APIs.
+* Google Nest Hub - A smart display device developed by Google that allows users to control their smart home devices, play music, watch videos, and access Google Assistant.
+* URL - Uniform Resource Locator, a reference to a web resource that specifies its location on the internet.
 ### 9.2.4 References
 * Complete list of all documents referenced
 * Identify each by title, report number, date, publishing org
 * Specify the sources from which the references originate
 ### 9.2.5 Acronyms and Abbreviations
-* Spell out / define acronyms
+* ES - Essentials
+* API - Application Programming Interface
+* IoT - Internet of Things
+* HTTP - Hypertext Transfer Protocol
