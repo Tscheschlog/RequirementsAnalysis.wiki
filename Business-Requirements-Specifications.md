@@ -14,6 +14,11 @@ The business will utilize the power of conversational AI to provide a more inter
 ## 1.5 Major stakeholders
 The major stakeholders in this business are the users who need to assemble the product, the developers who built the conversational AI platform, and the cloud hosting providers who will store the images and data.
 # 2. References
+* Dialogflow ES - https://cloud.google.com/dialogflow/docs
+* Google Actions - https://developers.google.com/assistant/conversational
+* Cloudinary - https://cloudinary.com/documentation/node_integration
+* Expressjs - https://expressjs.com/en/5x/api.html
+* Software Requirements, Third Edition Karl Wiegers and Joy Beatty - Personal Copy
 # 3. Business management requirements
 ## 3.1 Business environment
 The business will need to operate in a technology-driven environment with a focus on conversational AI and cloud computing.
