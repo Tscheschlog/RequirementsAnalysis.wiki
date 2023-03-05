@@ -69,8 +69,10 @@ The system will be retired when it is no longer needed or when newer technology 
 # 9. Information item Content
 ## 9.2 General Content
 ### 9.2.1 Identification
-* Title
-* revision notice
+Title: Viva: a Custom Conversation System for Providing Assembly Instructions
+Author: Christopher Tscheschlog
+Version: 1.0
+Date: March 4, 2023
 ### 9.2.2 Front Matter
 * table of contents
 * List of Figures
