@@ -75,12 +75,12 @@ Version: 1.0
 Date: March 4, 2023
 ### 9.2.2 Front Matter
 * Table of Contents
-  * 1. Introduction
-  * 1.1 Business purpose
-  * 1.2 Business scope
-  * 1.3 Business overview
-  * 1.4 Definitions
-  * 1.5 Major stakeholders
+  * Introduction
+    * 1.1 Business purpose
+    * 1.2 Business scope
+    * 1.3 Business overview
+    * 1.4 Definitions
+    * 1.5 Major stakeholders
   * 2. References
   * 3. Business management requirements
   * 3.1 Business environment
