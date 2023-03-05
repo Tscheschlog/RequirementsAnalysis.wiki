@@ -105,8 +105,16 @@ Date: March 4, 2023
   * Project Constraints
   * Appendix
     * 8.1 Acronyms and abbreviations
+  * Information item Content
+    * 9.2 General Content
+    * 9.2.1 Identification
+    * 9.2.3 Definitions
+    * 9.2.4 References
+    * 9.2.5 Acronyms and Abbreviations
 * List of Figures
+  * N/A
 * List of Tables
+  * N/A
 ### 9.2.3 Definitions
 * Cloudinary - A cloud-based media management platform that allows businesses to store, manage, and manipulate images and videos in the cloud.
 * Dialogflow ES - A natural language understanding platform that allows developers to create conversational interfaces for various platforms and devices.
