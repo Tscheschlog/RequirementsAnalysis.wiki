@@ -17,19 +17,75 @@
 
 
 ### Workshops
-
+* Workshops are structured meetings with multiple stakeholders and formal roles, such as a facilitator and a scribe.
+  * Stakeholders and content experts work together to define, create, refine, and reach closure on deliverables that represent user requirements.
+  * Workshops are used to elicit requirements from multiple stakeholders concurrently and are helpful when quick elicitation turnaround is needed.
+* Facilitation is the art of leading people through processes toward agreed-upon objectives in a manner that encourages participation, ownership, and productivity from all involved.
+  * The facilitator plays a critical role in planning the workshop, selecting participants, and guiding them to a successful outcome.
+  * Business analysts frequently facilitate elicitation workshops.
+  * A scribe assists the facilitator by capturing the points that come up during the discussion.
+* Workshops can be resource-intensive, sometimes requiring numerous participants for several days at a time.
+  * They must be well-planned to avoid wasting time.
+  * Minimize wasted time by coming into a workshop with drafts of materials prepared ahead of time.
+  * Rarely does it make sense to start a workshop with a completely blank slate.
+* Effective elicitation workshops require the following:
+  * Establish and enforce ground rules.
+  * Fill in all of the team roles.
+  * Plan an agenda.
+  * Stay in scope.
+  * Trap watch.
+  * Use parking lots to capture items for later consideration.
+  * Timebox discussions.
+  * Keep the team small but include the right stakeholders.
 
 ### Focus groups
-
+* A focus group is a representative group of users who provide input and ideas on a product's requirements
+* Focus groups are interactive and allow all users to voice their thoughts
+* They are useful for exploring the attitudes, impressions, preferences, and needs of users
+* They are particularly valuable for commercial products without access to end users within the company
+* Conflict management is important in focus groups
+* Look for nonverbal clues showing conflict or anger and try to understand the cause
+* If an individual will not participate in a productive way, talk with him privately to determine whether his presence will prevent the group from moving forward
+* Select focus group members carefully
+* Include users who have used previous versions or products similar to the one you're implementing
+* Either select a pool of users who are of the same type or select a pool representing the full spectrum of user classes
+* Focus groups must be facilitated and kept on topic without influencing opinions being expressed
+* Elicitation sessions with focus groups benefit from the same tips as workshops
+* Participants in focus groups normally do not have decision-making authority for requirements
 
 ### Observations
-
+* Users may have a hard time describing how they do their jobs precisely due to complex tasks or habitual execution, making observations beneficial
+* Observations can validate the information from other sources, identify new topics for interviews, identify problems with the current system, and suggest improvements for business processes
+* Observation sessions should be limited to two hours or less to avoid disrupting users' work activities and should be conducted for important or high-risk tasks and multiple user classes
+* BAs should abstract and generalize observations to ensure captured requirements apply to the user class as a whole, not just to that individual
+* Observations can be silent or interactive and should be documented for further analysis or video recorded if policies allow
+* A real-life example is provided where observation helped the BA team understand the need for an online product catalog in a call-center application for customer service representatives
 
 ### Questionnaires
-
+* Questionnaires are a useful tool to survey large groups of users to understand their needs.
+  * They are inexpensive and can be administered easily across geographical boundaries.
+  * Analyzed results of questionnaires can be used as input to other elicitation techniques.
+  * They can be used to identify users' biggest pain points with an existing system and to survey commercial product users for feedback.
+* The biggest challenge with questionnaires is preparing well-written questions.
+  * Tips are available for writing questionnaires, such as:
+    * Providing answer options that cover the full set of possible responses.
+    * Making answer choices mutually exclusive and exhaustive.
+    * Not phrasing questions in a way that implies a "correct" answer.
+    * Consistently using scales throughout the questionnaire.
+    * Using closed questions with two or more specific choices for statistical analysis.
+    * Consulting with an expert in questionnaire design and administration.
+    * Testing a questionnaire before distributing it.
+    * Avoid asking too many questions, as people may not respond.
 
 ### System interface analysis
-
+* Interface analysis is an independent elicitation technique that examines the systems to which your system connects.
+  * It reveals functional requirements regarding the exchange of data and services between systems.
+  * Context diagrams and ecosystem maps are useful for finding interfaces for further study.
+    * If an interface that has associated requirements is not represented in these diagrams, they are incomplete.
+* For each system that interfaces with yours, identify functionality in the other system that might lead to requirements for your system.
+  * These requirements could describe what data to pass to the other system, what data is received from it, and rules about that data, such as validation criteria.
+  * You might also discover existing functionality that you do not need to implement in your system.
+    * For example, through system interface analysis, you might learn that multiple systems pass orders to an order-management system, which performs the validation, so you don't need to build this function.
 
 ### User interface analysis
 
