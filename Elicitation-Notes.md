@@ -100,7 +100,19 @@
 * The UI should not be assumed to look or flow a certain way in the future system just because it does in the current system.
 
 ### Document analysis
-
+* Document analysis involves examining existing documentation for potential software requirements.
+  * Useful documentation includes requirements specifications, business processes, lessons-learned collections, and user manuals for existing or similar applications.
+  * Documents can describe corporate or industry standards that must be followed or regulations with which the product must comply.
+  * Past documentation can reveal functionality that might need to be retained, as well as obsolete functionality when replacing an existing system.
+  * For packaged-solution implementations, the vendor documentation mentions functionality that your users might need, but you might have to further explore how to implement it in the target environment.
+  * Comparative reviews can point out shortcomings in other products that you could address to gain a competitive advantage.
+  * Problem reports and enhancement requests collected from users by help desk and field support personnel can offer ideas for improving the system in future releases.
+* Document analysis is a way to get up to speed on an existing system or a new domain.
+  * Doing some research and drafting requirements beforehand reduces the elicitation meeting time needed.
+  * Document analysis can reveal information people don't tell you, either because they don't think of it or because they aren't aware of it.
+  * The results of document analysis can be used as input to user interviews.
+* A risk with this technique is that available documents might not be up to date.
+  * Requirements might have changed without the specifications being updated, or functionality might be documented that is not needed in a new system.
 
 
 ## Examples of Stakeholders
