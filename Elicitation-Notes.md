@@ -88,7 +88,16 @@
     * For example, through system interface analysis, you might learn that multiple systems pass orders to an order-management system, which performs the validation, so you don't need to build this function.
 
 ### User interface analysis
-
+* User interface (UI) analysis is an independent elicitation technique that involves studying existing systems to discover user and functional requirements.
+  * Interacting with the existing system directly is preferred, but screen shots can be used if necessary.
+  * User manuals for purchased packaged-software implementations often contain screen shots that will work fine as a starting point.
+  * If there is no existing system, user interfaces of similar products can be looked at.
+* UI analysis can help identify a complete list of screens to discover potential features when working with packaged solutions or existing systems.
+  * Navigating the existing UI can help learn about the common steps users take in the system and draft use cases to review with users.
+  * UI analysis can reveal pieces of data that users need to see.
+  * It's a great way to get up to speed on how an existing system works, unless a lot of training is required.
+* Certain functionality should not be assumed to be needed in the new system just because it's found in an existing one.
+* The UI should not be assumed to look or flow a certain way in the future system just because it does in the current system.
 
 ### Document analysis
 
