@@ -2,12 +2,9 @@
 * Users: Those who need to assemble the product, and will be using the conversational AI platform.
 * Developers: The team responsible for building and maintaining the conversational AI platform and the supporting infrastructure.
 * Cloud hosting providers: The third-party cloud service provider will be hosting the images and data used by the platform.
-* Investors: The individuals or organizations who have invested in the business and have a financial stake in its success.
-* Business owners: The individuals who own and operate the business, and are responsible for its overall success.
+* Business owners: The individual who own and operate the business, and are responsible for its overall success.
 * Regulators: Any regulatory bodies or government agencies who may have oversight over the business operations or the product itself.
-* Competitors: Other businesses that may offer similar products or services, and may impact the success of this business.
-* Suppliers: Any third-party suppliers or vendors who provide materials or services necessary for the product or the business operations.
-* Partners: Any other businesses or organizations that collaborate with the business, such as marketing or distribution partners.
+
 Each of these stakeholders will have their own set of interests, concerns, and expectations related to the project. For example, users will be interested in a user-friendly and easy-to-use conversational AI platform that provides clear and concise instructions. Developers will be interested in building a scalable and maintainable platform that meets the needs of the business and its users. Investors will be interested in the financial success of the business, while regulators will be interested in ensuring that the product is safe and complies with relevant regulations.
 
 ## User Characteristics
