@@ -117,6 +117,28 @@
 
 ## Examples of Stakeholders
 
+* Stakeholders are individuals or groups who have an interest in the software being developed. Examples of software stakeholders include:
+
+  1. Customers: They are the ones who use the software, and they can be external or internal customers. They provide requirements, feedback, and funding.
+
+  1. End-users: They are the individuals who will be directly interacting with the software on a regular basis. They may not have a say in the development process, but they are the ultimate judges of whether the software is usable and meets their needs.
+
+  1. Business analysts: They are responsible for understanding the business requirements and translating them into software requirements.
+
+  1. Project managers: They are responsible for managing the project and ensuring that it is completed on time, within budget, and to the required quality.
+
+  1. Developers: They are responsible for designing, coding, and testing the software.
+
+  1. Testers: They are responsible for testing the software and ensuring that it meets the requirements.
+
+  1. Technical writers: They are responsible for documenting the software, creating user manuals, and writing help files.
+
+  1. Sales and marketing: They are responsible for selling the software and promoting it to potential customers.
+
+  1. Support staff: They are responsible for providing technical support to customers who are using the software.
+
+* Each stakeholder has a unique perspective and set of requirements that must be taken into account during the software development process. Understanding the needs and expectations of each stakeholder is critical for the success of the project.
+
 ## Identifying stakeholders
 
 ## Sources
