@@ -153,4 +153,13 @@
   1. Analyze feedback: Analyze feedback from stakeholders throughout the project to identify any new stakeholders or changes in stakeholder needs. This can help to ensure that all stakeholders are kept informed and involved throughout the project.
 
 ## Sources
-
+* Stakeholders: People who have a stake in the software product, such as users, customers, domain experts, managers, developers, and testers.
+* Existing documentation: Any documentation that describes the current system, including requirements, user manuals, design documents, and business processes.
+* Observation: Direct observation of users or stakeholders performing their tasks, whether it's on-site or through video recording.
+* Surveys and/or questionnaires: Feedback gathered through surveys and questionnaires can help identify requirements.
+* Prototyping: Rapidly creating a prototype of a system can help elicit requirements by providing users and stakeholders with a visual representation of the software.
+* Brainstorming and/or focus groups: Gathering a group of stakeholders together to brainstorm ideas can be an effective way to elicit requirements.
+* Interviews: One-on-one or small group interviews can be a way to elicit detailed requirements from stakeholders.
+* Scenarios and use cases: Describing scenarios or use cases can help elicit requirements by helping stakeholders think about how they will use the software in their day-to-day tasks.
+* Workshops: Collaborative workshops can be a way to bring together stakeholders and team members to discuss and elicit requirements in a structured way.
+* Competitor analysis: Analyzing competitors' products and features can help identify requirements that should be included in the software product.
