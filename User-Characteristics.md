@@ -27,6 +27,6 @@ We will create prototypes of the conversational AI platform to provide stakehold
 ### User stories
 We will gather and document user stories to gain a better understanding of the needs and expectations of our users. This will involve talking to users and asking them to describe their experiences and challenges related to assembling products and using that information to create user stories that capture their needs and requirements.
 
-We plan to use tools such as Figma or Sketch to create the prototypes and will use a collaborative approach to elicit requirements from stakeholders and ensure that their needs are being addressed in the design of the conversational AI platform.
+We plan to use tools such as Figma to create the prototypes and will use a collaborative approach to elicit requirements from stakeholders and ensure that their needs are being addressed in the design of the conversational AI software.
 
 
