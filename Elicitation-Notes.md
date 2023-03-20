@@ -1,4 +1,5 @@
 ## General Techniques
+[User Characteristics](https://github.com/Tscheschlog/RequirementsAnalysis/wiki/User-Characteristics)
 ### Interviews
 * Interviews are a traditional source of requirements input for both commercial products and information systems.
   * They are easier to schedule and lead than large-group activities such as requirements workshops.
