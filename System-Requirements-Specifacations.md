@@ -1,3 +1,5 @@
+
+***
 # Introduction
 ## 1.1 Purpose
 The purpose of the software is to provide users with interactive assembly instructions through the use of a conversational AI platform utilizing Dialogflow ES and Google Nest Hub.
@@ -21,38 +23,33 @@ Site adaptation requirements: The system requires internet access.
 ### 1.3.3 User characteristics
 The intended groups of users of the product are those who need to assemble a product. They may have varying levels of education, experience, and technical expertise. They may also have physical or mental disabilities that may influence usability. The conversational AI platform should be designed to provide clear and concise instructions that are easy to understand, regardless of the user's background.
 ### 1.3.4 Limitations
-a) Regulatory policies: The conversational AI platform should comply with any relevant regulations regarding privacy and data protection.
-b) Hardware limitations: The platform should be compatible with Google Nest Hub's signal timing requirements.
-c) Interfaces to other applications: The platform should be able to interface with the cloud server hosted by Cloudinary and the express server used to handle requests from Google Nest Hub.
-d) Parallel operation: The platform should be able to handle multiple requests from different users simultaneously.
-e) Audit functions: The platform should be able to log user interactions for auditing purposes.
-f) Control functions: The platform should be able to accurately respond to user requests and provide clear and concise instructions.
-g) Higher-order language requirements: The platform should support multiple languages to accommodate users who speak languages other than English.
-h) Signal handshake protocols: The platform should support signal handshake protocols such as XON-XOFF and ACK-NACK.
-i) Quality requirements: The platform should be reliable and accurate in providing assembly instructions.
-j) Criticality of the application: The platform should provide accurate instructions to avoid any potential hazards that may arise during the assembly process.
-k) Safety and security considerations: The platform should be designed to ensure the safety and security of user data and interactions.
-l) Physical/mental considerations: The platform should be designed to accommodate users with physical or mental disabilities.
+* Regulatory policies: The conversational AI platform should comply with any relevant regulations regarding privacy and data protection.
+* Hardware limitations: The platform should be compatible with Google Nest Hub's signal timing requirements.
+* Interfaces to other applications: The platform should be able to interface with the cloud server hosted by Cloudinary and the express server used to handle requests from Google Nest Hub.
+* Parallel operation: The platform should be able to handle multiple requests from different users simultaneously.
+* Audit functions: The platform should be able to log user interactions for auditing purposes.
+* Control functions: The platform should be able to accurately respond to user requests and provide clear and concise instructions.
+* Higher-order language requirements: The platform should support multiple languages to accommodate users who speak languages other than English.
+* Signal handshake protocols: The platform should support signal handshake protocols such as XON-XOFF and ACK-NACK.
+* Quality requirements: The platform should be reliable and accurate in providing assembly instructions.
+* Criticality of the application: The platform should provide accurate instructions to avoid any potential hazards that may arise during the assembly process.
+* Safety and security considerations: The platform should be designed to ensure the safety and security of user data and interactions.
+* Physical/mental considerations: The platform should be designed to accommodate users with physical or mental disabilities.
 ## 1.4 Definitions
- Assembly:
- Cloudinary:
- Dialogflow ES:
- Expressjs:
- Google Nest Hub:
-
-References
- Dialogflow ES -
- Expressjs -
- Google Actions -
- Software Requirements, Third Edition Karl Wiegers and Joy Beatty - Personal Copy
- Cloudinary -
-
-Compliance:
-Guidance:
-Compliance:
-List of documents containing requirements which are included by that citation
-Guidance:
-List of documents containing information, but no requirements
+*  Cloudinary: Cloudinary is a cloud-based media management platform that provides developers with an end-to-end solution for managing, optimizing, and delivering images and videos. It allows users to upload, store, manipulate, optimize, and deliver media assets in real time, with features such as dynamic image and video manipulation, AI-based image analysis, and automatic optimization for different devices and formats.
+*  Dialogflow ES: Dialogflow ES (Enterprise Edition) is a natural language processing (NLP) platform developed by Google that allows developers to create conversational interfaces, such as chatbots and voice assistants. It uses machine learning algorithms to understand user input and generate responses and provides tools for designing conversation flows, integrating with other systems, and analyzing user interactions.
+*  Expressjs: Expressjs is a popular open-source framework for building web applications in Node.js. It provides a set of flexible and modular tools for creating web servers and APIs, handling HTTP requests and responses, and routing and middleware management. Expressjs is known for its simplicity and scalability and is widely used in production environments for building web applications of various sizes and complexity.
+*  Google Nest Hub: Google Nest Hub is a smart display device developed by Google that integrates with various smart home devices and services, and allows users to control and monitor them through a touchscreen interface and voice commands. It features a 7-inch display, Google Assistant integration, and support for video calling, media playback, and smart home automation. It can also display information such as weather, news, and calendar events, and can be personalized with various clock faces and backgrounds.
+References:
+*  Dialogflow ES - https://cloud.google.com/dialogflow/docs
+*  Expressjs - https://expressjs.com/en/resources/glossary.html
+*  Google Actions -  https://developers.google.com/assistant/docs
+*  Software Requirements, Third Edition Karl Wiegers and Joy Beatty - Personal Copy
+*  Cloudinary - https://cloudinary.com/documentation
+<p>Compliance:<br>
+List of documents containing requirements which are included by that citation<br>
+Guidance:<br>
+List of documents containing information, but no requirements</p>
 References:
 Dialogflow ES -[ https://cloud.google.com/dialogflow/docs](https://cloud.google.com/dialogflow/docs)
 Expressjs -[ https://expressjs.com/en/5x/api.html](https://expressjs.com/en/5x/api.html)
@@ -264,3 +261,10 @@ Dialogflow ES
 Google Nest Hub
 Expressjs
 Cloudinary
+***
+
+***
+
+***
+
+***
