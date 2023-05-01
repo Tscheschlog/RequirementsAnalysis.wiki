@@ -61,6 +61,10 @@ Cloudinary -[ https://cloudinary.com/documentation/node_integration](https://clo
 <br>Software Requirements, Third Edition Karl Wiegers and Joy Beatty - Personal Copy
 <br>Cloudinary Node.js integration documentation:[ https://cloudinary.com/documentation/node_integration](https://cloudinary.com/documentation/node_integration)
 # 3. Requirements
+![1](https://user-images.githubusercontent.com/72578289/222938081-9a322639-77df-47a7-9dfb-4e585f6432ed.PNG)
+![2](https://user-images.githubusercontent.com/72578289/222938082-567d2a07-ccdf-4274-af03-b7358ad3e506.PNG)
+![3](https://user-images.githubusercontent.com/72578289/222938083-459a2cdb-fe7c-4f64-83c4-fb8192aa9122.PNG)
+![4](https://user-images.githubusercontent.com/72578289/222938084-881e68d5-8a17-41c2-8bff-e56666e1fc05.PNG)
 1. The software system should allow users to initiate the conversation by saying "Hey Google, start assembly instructions".
 2. The software system should be able to retrieve the current assembly step and provide the user with verbal instructions on what to do.
 3. The software system should be able to display the appropriate image for each assembly step on the Google Nest Hub.
