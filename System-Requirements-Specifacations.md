@@ -255,7 +255,7 @@ Dependencies:
 * The availability of developers to build and maintain the conversational AI platform.
 * The availability of cloud hosting providers to store the images and data.
 ## 5.2 Acronyms and Abbreviations
-ES - Essentials
-API - Application Programming Interface
-IoT - Internet of Things
-HTTP - Hypertext Transfer Protocol
+* ES - Essentials
+* API - Application Programming Interface
+* IoT - Internet of Things
+* HTTP - Hypertext Transfer Protocol
