@@ -38,38 +38,38 @@ The intended groups of users of the product are those who need to assemble a pro
 *  Dialogflow ES: Dialogflow ES (Enterprise Edition) is a natural language processing (NLP) platform developed by Google that allows developers to create conversational interfaces, such as chatbots and voice assistants. It uses machine learning algorithms to understand user input and generate responses and provides tools for designing conversation flows, integrating with other systems, and analyzing user interactions.
 *  Expressjs: Expressjs is a popular open-source framework for building web applications in Node.js. It provides a set of flexible and modular tools for creating web servers and APIs, handling HTTP requests and responses, and routing and middleware management. Expressjs is known for its simplicity and scalability and is widely used in production environments for building web applications of various sizes and complexity.
 *  Google Nest Hub: Google Nest Hub is a smart display device developed by Google that integrates with various smart home devices and services, and allows users to control and monitor them through a touchscreen interface and voice commands. It features a 7-inch display, Google Assistant integration, and support for video calling, media playback, and smart home automation. It can also display information such as weather, news, and calendar events, and can be personalized with various clock faces and backgrounds.
-<br>References:
+References:
 *  Dialogflow ES - https://cloud.google.com/dialogflow/docs
 *  Expressjs - https://expressjs.com/en/resources/glossary.html
 *  Google Actions -  https://developers.google.com/assistant/docs
 *  Software Requirements, Third Edition Karl Wiegers and Joy Beatty - Personal Copy
 *  Cloudinary - https://cloudinary.com/documentation
-<p>Compliance:<br>
-List of documents containing requirements which are included by that citation<br>
-Guidance:<br>
-List of documents containing information, but no requirements</p>
-References:
-Dialogflow ES -[ https://cloud.google.com/dialogflow/docs](https://cloud.google.com/dialogflow/docs)
-Expressjs -[ https://expressjs.com/en/5x/api.html](https://expressjs.com/en/5x/api.html)
-Google Actions -[ https://developers.google.com/assistant/conversational](https://developers.google.com/assistant/conversational)
-Software Requirements, Third Edition Karl Wiegers and Joy Beatty - Personal Copy
-Cloudinary -[ https://cloudinary.com/documentation/node_integration](https://cloudinary.com/documentation/node_integration)
-<br>Guidance:
-<br>Dialogflow ES documentation:[ https://cloud.google.com/dialogflow/docs](https://cloud.google.com/dialogflow/docs)
-<br>Expressjs API documentation:[ https://expressjs.com/en/5x/api.html](https://expressjs.com/en/5x/api.html)
-<br>Google Actions documentation:[ https://developers.google.com/assistant/conversational](https://developers.google.com/assistant/conversational)
-<br>Software Requirements, Third Edition Karl Wiegers and Joy Beatty - Personal Copy
-<br>Cloudinary Node.js integration documentation:[ https://cloudinary.com/documentation/node_integration](https://cloudinary.com/documentation/node_integration)
+### Compliance:
+List of documents containing requirements which are included by that citation
+### Guidance:
+List of documents containing information, but no requirements
+### References:
+* Dialogflow ES -[ https://cloud.google.com/dialogflow/docs](https://cloud.google.com/dialogflow/docs)
+* Expressjs -[ https://expressjs.com/en/5x/api.html](https://expressjs.com/en/5x/api.html)
+* Google Actions -[ https://developers.google.com/assistant/conversational](https://developers.google.com/assistant/conversational)
+* Software Requirements, Third Edition Karl Wiegers and Joy Beatty - Personal Copy
+* Cloudinary -[ https://cloudinary.com/documentation/node_integration](https://cloudinary.com/documentation/node_integration)
+### Guidance:
+* Dialogflow ES documentation:[ https://cloud.google.com/dialogflow/docs](https://cloud.google.com/dialogflow/docs)
+* Expressjs API documentation:[ https://expressjs.com/en/5x/api.html](https://expressjs.com/en/5x/api.html)
+* Google Actions documentation:[ https://developers.google.com/assistant/conversational](https://developers.google.com/assistant/conversational)
+* Software Requirements, Third Edition Karl Wiegers and Joy Beatty - Personal Copy
+* Cloudinary Node.js integration documentation:[ https://cloudinary.com/documentation/node_integration](https://cloudinary.com/documentation/node_integration)
 # 3. Requirements
 ![1](https://user-images.githubusercontent.com/72578289/222938081-9a322639-77df-47a7-9dfb-4e585f6432ed.PNG)
 ![2](https://user-images.githubusercontent.com/72578289/222938082-567d2a07-ccdf-4274-af03-b7358ad3e506.PNG)
 ![3](https://user-images.githubusercontent.com/72578289/222938083-459a2cdb-fe7c-4f64-83c4-fb8192aa9122.PNG)
 ![4](https://user-images.githubusercontent.com/72578289/222938084-881e68d5-8a17-41c2-8bff-e56666e1fc05.PNG)
 1. The software system should allow users to initiate the conversation by saying "Hey Google, start assembly instructions".
-2. The software system should be able to retrieve the current assembly step and provide the user with verbal instructions on what to do.
-3. The software system should be able to display the appropriate image for each assembly step on the Google Nest Hub.
-4. The software system should allow the user to proceed to the next assembly step by saying "Next".
-5. The software system should update the current assembly step and provide the next set of verbal instructions and display the next image for the assembly step.
+1. The software system should be able to retrieve the current assembly step and provide the user with verbal instructions on what to do.
+1. The software system should be able to display the appropriate image for each assembly step on the Google Nest Hub.
+1. The software system should allow the user to proceed to the next assembly step by saying "Next".
+1. The software system should update the current assembly step and provide the next set of verbal instructions and display the next image for the assembly step.
 6. The software system should store the current assembly step and user interactions on an express server.
 7. The software system should be built using Dialogflow ES, Google Nest Hub, Expressjs, and Cloudinary.
 8. The software system should be able to handle requests from the Google Nest Hub and store data on user interactions and assembly progress on the express server.
