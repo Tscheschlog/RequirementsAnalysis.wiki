@@ -1,13 +1,13 @@
-Introduction
-1.1 Purpose
+# Introduction
+## 1.1 Purpose
 The purpose of the software is to provide users with interactive assembly instructions through the use of a conversational AI platform utilizing Dialogflow ES and Google Nest Hub.
-1.2 Scope
+## 1.2 Scope
 The software product(s) to be produced by name are:
 Conversational AI platform using Dialogflow ES
 Google Nest Hub device
 The software product(s) will provide assembly instructions to users and display the corresponding images for each assembly step. The application of the software being specified is to provide a more interactive and engaging experience for users who need to assemble a product. The relevant benefits, objectives, and goals include increasing user satisfaction, reducing assembly errors, and providing clear and concise instructions to users. The statements in this section are consistent with similar statements in higher-level specifications (e.g., the system requirements specification).
-1.3 Product overview
-1.3.1 Product perspective
+## 1.3 Product overview
+### 1.3.1 Product perspective
 The system is a custom conversation using Dialogflow ES and Google Nest Hub to provide in-depth instructions for the assembly of a product. It is an element of a larger system that includes Cloudinary and an express server. The interfaces between the system and the larger system are as follows:
 System interfaces: The system interacts with Dialogflow ES to provide natural language processing and with Google Nest Hub to display the instructions.
 User interfaces: The system uses a conversational interface with users.
@@ -17,10 +17,10 @@ Communications interfaces: The system uses the internet to communicate with Clou
 Memory: The system uses cloud storage for images and user data.
 Operations: The system provides assembly instructions to users.
 Site adaptation requirements: The system requires internet access.
-1.3.2 Product functions
-1.3.3 User characteristics
+### 1.3.2 Product functions
+### 1.3.3 User characteristics
 The intended groups of users of the product are those who need to assemble a product. They may have varying levels of education, experience, and technical expertise. They may also have physical or mental disabilities that may influence usability. The conversational AI platform should be designed to provide clear and concise instructions that are easy to understand, regardless of the user's background.
-1.3.4 Limitations
+### 1.3.4 Limitations
 a) Regulatory policies: The conversational AI platform should comply with any relevant regulations regarding privacy and data protection.
 b) Hardware limitations: The platform should be compatible with Google Nest Hub's signal timing requirements.
 c) Interfaces to other applications: The platform should be able to interface with the cloud server hosted by Cloudinary and the express server used to handle requests from Google Nest Hub.
@@ -33,7 +33,7 @@ i) Quality requirements: The platform should be reliable and accurate in providi
 j) Criticality of the application: The platform should provide accurate instructions to avoid any potential hazards that may arise during the assembly process.
 k) Safety and security considerations: The platform should be designed to ensure the safety and security of user data and interactions.
 l) Physical/mental considerations: The platform should be designed to accommodate users with physical or mental disabilities.
-1.4 Definitions
+## 1.4 Definitions
  Assembly:
  Cloudinary:
  Dialogflow ES:
@@ -66,7 +66,7 @@ Expressjs API documentation:[ https://expressjs.com/en/5x/api.html](https://expr
 Google Actions documentation:[ https://developers.google.com/assistant/conversational](https://developers.google.com/assistant/conversational)
 Software Requirements, Third Edition Karl Wiegers and Joy Beatty - Personal Copy
 Cloudinary Node.js integration documentation:[ https://cloudinary.com/documentation/node_integration](https://cloudinary.com/documentation/node_integration)
-3. Requirements
+# 3. Requirements
 a) Specify all of the software requirements to a level of detail sufficient to enable designers to design a software system to satisfy those requirements.
 The software system should be designed to use Dialogflow ES and Google Nest Hub for providing interactive and engaging assembly instructions to the users.
 The software system should allow users to initiate the conversation by saying "Hey Google, start assembly instructions".
@@ -100,7 +100,7 @@ Retrieving and displaying the appropriate image/diagram for each assembly step
 Updating and storing data on the user's progress in the assembly process
 Providing accurate and reliable instructions for each assembly step
 Handling user requests and providing clear and concise instructions to users
-3.1 Functions
+## 3.1 Functions
 Define the fundamental actions that have to take place in the software in accepting and processing the inputs and in processing and generating the outputs, including:
 a) Validity checks on the inputs: The software will perform validity checks on user input to ensure that the correct assembly process is selected, and that the user's requests are properly interpreted.
 b) Exact sequence of operations: The software will follow a pre-defined sequence of operations to guide the user through the assembly process, ensuring that each step is completed correctly before proceeding to the next.
@@ -122,7 +122,7 @@ Formulas for Input-to-Output Conversion:
 Dialogflow ES natural language processing to understand user requests
 Express server to handle requests and store data
 Cloudinary to store images for assembly process
-3.2 Performance requirements
+## 3.2 Performance requirements
 Specify both the static and the dynamic numerical requirements placed on the software or on human interaction with the software as a whole.
 Static numerical requirements may include the following:
 a) The number of terminals to be supported: 1 (Google Nest Hub)
@@ -138,12 +138,12 @@ The system should be able to adapt to user input and provide accurate instructio
 The system should be able to display the appropriate image or diagram for each step of the assembly process.
 The system should be able to handle interruptions and resume the assembly process from where it left off.
 The system should be able to handle a high volume of user requests without slowing down or crashing.
-3.3 Usability Requirements:
+## 3.3 Usability Requirements:
 To ensure the conversational AI platform provides a high-quality user experience, the following usability requirements must be met:
 Effectiveness: The platform should be able to accurately understand user requests and provide clear and concise assembly instructions without errors.
 Efficiency: The platform should be able to provide assembly instructions quickly and without unnecessary delays, allowing users to complete the assembly process efficiently.
 Satisfaction: The platform should be engaging and user-friendly, providing a positive user experience that increases user satisfaction with the assembly process.
-3.4 Interface requirements
+## 3.4 Interface requirements
 a) Name of item:
 Conversational AI platform
 Express server
@@ -170,7 +170,7 @@ k) Command formats:
 Conversational AI platform: Natural language commands
 Express server: HTTP requests
 l) Endmessages: N/A
-3.5 Logical database requirements:
+## 3.5 Logical database requirements:
 a) Types of information used by various functions:
 The types of information used by various functions include assembly steps, user interactions, and images of the product being assembled.
 b) Frequency of use:
@@ -183,11 +183,11 @@ e) Integrity constraints:
 Integrity constraints are required to ensure the accuracy of the data, including ensuring that assembly steps and images are correctly linked, and that user interactions are stored accurately and associated with the correct step.
 f) Data retention requirements:
 The data retention requirements include storing user interactions for a certain period to enable users to go back and review their progress, and retaining images for as long as they are needed to provide assembly instructions.
-3.6 Design constraints
+## 3.6 Design constraints
 Technology constraints: The system design will be constrained by the processing power and storage capacity of the Google Nest Hub and Cloudinary, respectively.
 Regulatory requirements: There are no specific regulatory requirements that need to be considered for this system design.
 Project limitations: The system design will need to operate within the limitations of the available technology and resources, including the capabilities of Dialogflow ES, Google Nest Hub, and Cloudinary. The design must also adhere to the established business model and operational policies and rules.
-3.7 Software system attributes
+## 3.7 Software system attributes
 a) Reliability: This attribute refers to the ability of the system to perform its intended functions accurately and consistently over a specified period. It is important to ensure that the conversational AI platform and express server can handle user requests and provide accurate instructions for each assembly step without any errors.
 b) Availability: This attribute refers to the ability of the system to be available and operational whenever it is needed. The business operates in a 24/7 mode, and users may need to access the conversational AI platform at any time. It is important to ensure that the system has a defined availability level that guarantees users' access to the system at any time. Checkpoint, recovery, and restart should be established to guarantee a defined availability level for the entire system.
 c) Security
@@ -223,18 +223,18 @@ Percentage of code that is host-dependent: N/A
 Use of a proven portable language: Dialogflow ES uses a proven portable language.
 Use of a particular compiler or language subset: N/A
 Use of a particular operating system: Dialogflow ES is designed to integrate conversational interfaces into mobile apps, web applications, devices, and bots, which means that it is not designed for use with a particular operating system. Similarly, Express.js is a Node.js framework used for building web applications that is not dependent on any particular operating system.
-3.8 Supporting information
-4. Verification
-4.1 Verification approach:
+## 3.8 Supporting information
+# 4. Verification
+## 4.1 Verification approach:
 The verification approach for the conversational AI platform will be based on functional testing, which involves testing the system against a set of predefined requirements to ensure that it meets the desired functionality. The system will also undergo performance testing to ensure that it can handle a large number of users and requests without slowing down.
-4.2 Verification methods:
+## 4.2 Verification methods:
 The following verification methods will be used to verify the conversational AI platform:
 Unit testing: This will involve testing individual components of the platform to ensure that they function correctly.
 Integration testing: This will involve testing the integration between different components of the platform to ensure that they work together correctly.
 System testing: This will involve testing the system as a whole to ensure that it meets the requirements and functions correctly.
 Acceptance testing: This will involve testing the platform with real users to ensure that it meets their needs and expectations.
 Performance testing: This will involve testing the system's performance under various loads and conditions to ensure that it can handle a large number of users and requests.
-4.3 Verification criteria:
+## 4.3 Verification criteria:
 The following verification criteria will be used to determine whether the conversational AI platform meets the desired level of quality:
 The platform must accurately understand and respond to user requests for assembly instructions.
 The platform must display the appropriate images for each assembly step.
@@ -242,8 +242,8 @@ The express server must handle requests from Google Nest Hub and store data on u
 The platform must provide clear and concise instructions to users.
 The platform must be intuitive and easy to use for users.
 The platform must be able to handle a large number of users and requests without slowing down.
-5. Appendices
-5.1 Assumptions and dependencies
+# 5. Appendices
+## 5.1 Assumptions and Dependencies
 Assumptions:
 The availability and compatibility of Dialogflow ES, Google Nest Hub, Cloudinary and Expressjs.
 The availability and stability of internet connectivity.
@@ -258,7 +258,7 @@ The availability of a cloud-based media management platform to store the images 
 The availability of an express server to handle user requests and store data.
 The availability of developers to build and maintain the conversational AI platform.
 The availability of cloud hosting providers to store the images and data.
-5.2 Acronyms and abbreviations
+## 5.2 Acronyms and Abbreviations
 Acronyms:
 Dialogflow ES
 Google Nest Hub
